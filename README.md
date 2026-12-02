@@ -29,7 +29,7 @@
 
 # 🛠 Tecnologías, Proyectos y Dominios
 
-### 🛠 Tecnologías
+###  Tecnologías
 
 <div align="center">
 
@@ -40,7 +40,7 @@
 
 </div>
 
-### 🧪 Proyectos
+###  Proyectos
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
@@ -51,7 +51,7 @@
 
 <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg" width="100%" alt="divider" />
 
-### 📊 Estadísticas Vitales
+###  Estadísticas Vitales
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=IngAnt27&theme=radical" alt="GitHub Streak" />
@@ -66,7 +66,7 @@
 
 <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg" width="100%" alt="divider" />
 
-## 🤝 Colaboración
+##  Colaboración
 
 Estoy abierto a colaborar en:
 
@@ -74,18 +74,17 @@ Estoy abierto a colaborar en:
 - Herramientas educativas y plataformas de automatización
 - Proyectos de análisis de datos y desarrollo de software en Java o TypeScript
 
-## 📫 Contacto
+##  Contacto
 
 <p align="center">
   <a href="https://antdev.codes/"><img src="https://img.shields.io/badge/Portafolio-antdev.codes-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
   <a href="mailto:antdev27@gmail.com"><img src="https://img.shields.io/badge/email-antdev27@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/TU-USUARIO-LINKEDIN"><img src="https://img.shields.io/badge/linkedin-TU--USUARIO-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
 </p>
 
 <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg" width="100%" alt="divider" />
 
 <p align="center">
-  ⚡ Construyendo soluciones prácticas con código limpio<br/>
+   Construyendo soluciones prácticas con código limpio<br/>
   ¡Deja una ⭐ en los repositorios si te resultaron útiles!
 </p>
 
