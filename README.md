@@ -44,6 +44,7 @@
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
+| [**Gestor de Evidencias**](https://github.com/IngAnt27/Gestor-de-Evidencias) | Sistema para registrar, organizar y dar seguimiento a evidencias, con control de archivos y consulta centralizada. | TU-STACK |
 | **KORA** | Sistema integral de gestión escolar con roles, asistencia, notas por bloque y reportes de pagos. | Next.js, TypeScript, Tailwind, Supabase |
 | **Estadiscando** | Aplicación web de análisis estadístico con tablas de frecuencias, cuantiles, histogramas e impresión de reportes. | React, Node.js, SQLite |
 | **Calculadora Científica** | Aplicación de escritorio para cálculo de derivadas, integrales y graficación de funciones. | Java (Swing), SQLite |
@@ -56,6 +57,9 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=IngAnt27&theme=radical" alt="GitHub Streak" />
   <br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IngAnt27&theme=radical" alt="Resumen de contribuciones" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IngAnt27&theme=radical" alt="Lenguajes más usados (commits)" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IngAnt27&theme=radical" alt="Lenguajes más usados (repositorios)" />
   <br/>
   <img src="https://komarev.com/ghpvc/?username=IngAnt27&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square" alt="Profile views" />
 </div>
