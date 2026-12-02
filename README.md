@@ -1,46 +1,46 @@
-<!-- Encabezado estilo onda -->
+<!-- Encabezado animado -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Antonio%20M%C3%A9ndez&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingenier%C3%ADa%20en%20Sistemas%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Antonio%20M%C3%A9ndez&fontSize=70&animation=twinkling" width="100%" alt="Antonio Méndez - encabezado" />
 </div>
 
-<br/>
-
-> **Hey There!, soy Antonio Méndez**
+### `> Hey There!, soy Antonio Méndez`
 
 <p align="center">
-  「 Estudiante de Ingeniería en Sistemas y desarrollador Full-Stack creando soluciones web y de escritorio 」
+  <code>「 Estudiante de Ingeniería en Sistemas y desarrollador Full-Stack creando soluciones web y de escritorio 」</code>
 </p>
 
 <p align="center">
-  <a href="https://github.com/IngAnt27">
-    <img src="https://img.shields.io/badge/GitHub-IngAnt27-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <img src="https://img.shields.io/badge/Open%20to-Collaboration-1f6feb?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to collaboration" />
-  <img src="https://komarev.com/ghpvc/?username=IngAnt27&style=for-the-badge&color=0e75b6&label=VIEWS" alt="Profile views" />
+  <a href="https://antdev.codes/"><img src="https://img.shields.io/badge/Portafolio-antdev.codes-22c55e?style=flat-square&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
+  <a href="https://github.com/IngAnt27/IngAnt27"><img src="https://img.shields.io/badge/profile%20repo-system%20README-a78bfa?style=flat-square&logo=github" alt="Profile repo" /></a>
+  <img src="https://img.shields.io/badge/open%20to-collaboration-f59e0b?style=flat-square" alt="Open to collaboration" />
 </p>
 
-<img src="./assets/divider-neon.svg" width="100%" />
+<p align="center">
+  <a href="https://antdev.codes/"><b>Portafolio</b></a>
+  &nbsp;|&nbsp;
+  <a href="#-proyectos"><b>Proyectos</b></a>
+  &nbsp;|&nbsp;
+  <a href="#-colaboración"><b>Colaboración</b></a>
+  &nbsp;|&nbsp;
+  <a href="#-contacto"><b>Contacto</b></a>
+</p>
 
-### 🛠️ Tecnologías y Herramientas
+<img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg" width="100%" alt="divider" />
+
+# 🛠 Tecnologías, Proyectos y Dominios
+
+### 🛠 Tecnologías
 
 <div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+
+| | | | | | |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" /> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="48" height="48" alt="React" /> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next.js" /> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind CSS" /> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" /> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" height="48" alt="Java" /> |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++" /> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL" /> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="48" height="48" alt="SQLite" /> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="48" height="48" alt="Supabase" /> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="48" height="48" alt="Git" /> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powerbi/powerbi-original.svg" width="48" height="48" alt="Power BI" /> |
+
 </div>
 
-<img src="./assets/divider-neon.svg" width="100%" />
-
-### 🧪 Proyectos Destacados
+### 🧪 Proyectos
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
@@ -48,51 +48,44 @@
 | **Estadiscando** | Aplicación web de análisis estadístico con tablas de frecuencias, cuantiles, histogramas e impresión de reportes. | React, Node.js, SQLite |
 | **Calculadora Científica** | Aplicación de escritorio para cálculo de derivadas, integrales y graficación de funciones. | Java (Swing), SQLite |
 
-<img src="./assets/divider-neon.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg" width="100%" alt="divider" />
 
 ### 📊 Estadísticas Vitales
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IngAnt27&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api?username=IngAnt27&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IngAnt27&theme=radical" alt="GitHub Streak" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IngAnt27&theme=radical" alt="Resumen de contribuciones" />
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=IngAnt27&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square" alt="Profile views" />
 </div>
 
-<br/>
+<img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg" width="100%" alt="divider" />
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IngAnt27&theme=tokyonight" alt="Lenguajes más usados" />
-</div>
-
-<img src="./assets/divider-neon.svg" width="100%" />
-
-### 🤝 Colaboración
+## 🤝 Colaboración
 
 Estoy abierto a colaborar en:
-* Desarrollo de aplicaciones web Full-Stack y sistemas de gestión.
-* Herramientas educativas y plataformas de automatización.
-* Proyectos de análisis de datos y desarrollo de software en Java o TypeScript.
 
----
+- Desarrollo de aplicaciones web Full-Stack y sistemas de gestión
+- Herramientas educativas y plataformas de automatización
+- Proyectos de análisis de datos y desarrollo de software en Java o TypeScript
 
-### 📫 Contacto
+## 📫 Contacto
 
-<div align="center">
-  <a href="mailto:antdev27@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/tu-usuario-linkedin">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
+<p align="center">
+  <a href="https://antdev.codes/"><img src="https://img.shields.io/badge/Portafolio-antdev.codes-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
+  <a href="mailto:antdev27@gmail.com"><img src="https://img.shields.io/badge/email-antdev27@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/TU-USUARIO-LINKEDIN"><img src="https://img.shields.io/badge/linkedin-TU--USUARIO-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+</p>
 
-<br/>
+<img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg" width="100%" alt="divider" />
 
 <p align="center">
   ⚡ Construyendo soluciones prácticas con código limpio<br/>
   ¡Deja una ⭐ en los repositorios si te resultaron útiles!
 </p>
 
-<!-- Pie de página estilo onda -->
+<!-- Pie de página animado -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer" />
 </div>
