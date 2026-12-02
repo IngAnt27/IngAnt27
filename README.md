@@ -19,7 +19,7 @@
   <img src="https://komarev.com/ghpvc/?username=IngAnt27&style=for-the-badge&color=0e75b6&label=VIEWS" alt="Profile views" />
 </p>
 
----
+<img src="./assets/divider-neon.svg" width="100%" />
 
 ### 🛠️ Tecnologías y Herramientas
 
@@ -38,7 +38,7 @@
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 </div>
 
----
+<img src="./assets/divider-neon.svg" width="100%" />
 
 ### 🧪 Proyectos Destacados
 
@@ -48,7 +48,7 @@
 | **Estadiscando** | Aplicación web de análisis estadístico con tablas de frecuencias, cuantiles, histogramas e impresión de reportes. | React, Node.js, SQLite |
 | **Calculadora Científica** | Aplicación de escritorio para cálculo de derivadas, integrales y graficación de funciones. | Java (Swing), SQLite |
 
----
+<img src="./assets/divider-neon.svg" width="100%" />
 
 ### 📊 Estadísticas Vitales
 
@@ -60,10 +60,10 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IngAnt27&layout=compact&theme=tokyonight&hide_border=true&locale=es&langs_count=8" alt="Lenguajes más usados" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IngAnt27&theme=tokyonight" alt="Lenguajes más usados" />
 </div>
 
----
+<img src="./assets/divider-neon.svg" width="100%" />
 
 ### 🤝 Colaboración
 
