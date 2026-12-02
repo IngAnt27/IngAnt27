@@ -44,7 +44,7 @@
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
-| [**Gestor de Evidencias**](https://github.com/IngAnt27/Gestor-de-Evidencias) | Sistema para registrar, organizar y dar seguimiento a evidencias, con control de archivos y consulta centralizada. | TU-STACK |
+| [**Gestor de Evidencias**](https://github.com/IngAnt27/Gestor-de-Evidencias) | Sistema web para gestionar, custodiar y firmar evidencias digitales con validez legal (Decreto 47-2008 de Guatemala): firma electrónica avanzada RSA-SHA256, cadena de custodia automática, verificación de integridad y certificados PDF de trazabilidad. | React, Node.js, Express, SQLite, MySQL, JWT, bcrypt |
 | **KORA** | Sistema integral de gestión escolar con roles, asistencia, notas por bloque y reportes de pagos. | Next.js, TypeScript, Tailwind, Supabase |
 | **Estadiscando** | Aplicación web de análisis estadístico con tablas de frecuencias, cuantiles, histogramas e impresión de reportes. | React, Node.js, SQLite |
 | **Calculadora Científica** | Aplicación de escritorio para cálculo de derivadas, integrales y graficación de funciones. | Java (Swing), SQLite |
