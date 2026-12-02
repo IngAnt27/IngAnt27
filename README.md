@@ -60,7 +60,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IngAnt27&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IngAnt27&layout=compact&theme=tokyonight&hide_border=true&locale=es&langs_count=8" alt="Lenguajes más usados" />
 </div>
 
 ---
@@ -77,7 +77,7 @@ Estoy abierto a colaborar en:
 ### 📫 Contacto
 
 <div align="center">
-  <a href="mailto:tu-correo@ejemplo.com">
+  <a href="mailto:antdev27@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://linkedin.com/in/tu-usuario-linkedin">
